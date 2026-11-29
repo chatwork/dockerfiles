@@ -1,4 +1,4 @@
-FROM chatwork/aws:2.42.5
+FROM chatwork/aws:2.42.6
 
 ARG TARGETARCH
 ARG ATLANTIS_VERSION=0.50.0

@@ -1,8 +1,8 @@
-ARG AWSCLI_VERSION=2.42.7
+ARG AWSCLI_VERSION=2.43.0
 
 FROM amazon/aws-cli:${AWSCLI_VERSION}
 
-ARG AWSCLI_VERSION=2.42.7
+ARG AWSCLI_VERSION=2.43.0
 LABEL version="${AWSCLI_VERSION}"
 LABEL maintainer="ozaki@chatwork.com"
 LABEL maintainer="sakamoto@chatwork.com"

@@ -1,1203 +1,1188 @@
 dependencies:
   helm:
-    version: 3.22.1
-    previousVersion: 3.22.0
+    version: 3.22.2
+    previousVersion: 3.22.1
     versions:
     - 3.19.2
     - 3.21.3
     - 3.22.0
     - 3.22.1
+    - 3.22.2
     githubRelease:
       assets:
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-amd64.tar.gz.asc
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:42Z"
-        digest: sha256:5cc8f39149f0f552837ec9f7e89a71714cf659f5f15544c04d7807a8e19b0132
-        download_count: 51
-        id: 644549186
+        created_at: "2026-12-06T22:46:20Z"
+        digest: sha256:1374c1fcba9da414773e334048bbea14f74aab0e1a91a67e53c7a15548919f83
+        download_count: 1
+        id: 842876652
         label: null
-        name: helm-v3.22.1-darwin-amd64.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawpC
-        size: 870
+        name: helm-v3.22.2-darwin-amd64.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUbs
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:43Z"
+        updated_at: "2026-12-06T22:46:23Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549186
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-amd64.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876652
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:43Z"
-        digest: sha256:6245f32dea9a3a89f94b42225ffe2fc3f9d043d82ce715ca68695edbcf875301
-        download_count: 50
-        id: 644549198
+        created_at: "2026-12-06T22:46:22Z"
+        digest: sha256:412aa5cb03702ee86f192bb123cec4e83b38b9c5d057934c32b257e673f47975
+        download_count: 1
+        id: 842876743
         label: null
-        name: helm-v3.22.1-darwin-amd64.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawpO
-        size: 870
+        name: helm-v3.22.2-darwin-amd64.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUdH
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:43Z"
+        updated_at: "2026-12-06T22:46:23Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549198
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-amd64.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876743
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:43Z"
-        digest: sha256:ca94fa97e09d88e3c196cde5a2187fd564c5aad0c4e10787b36f845da582d53c
-        download_count: 46
-        id: 644549209
+        created_at: "2026-12-06T22:46:23Z"
+        digest: sha256:089c09e0c5181259c119f29ef4a8906f1789ffefd4051997cda330dc338a8908
+        download_count: 1
+        id: 842876758
         label: null
-        name: helm-v3.22.1-darwin-amd64.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawpZ
-        size: 870
+        name: helm-v3.22.2-darwin-amd64.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUdW
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:43Z"
+        updated_at: "2026-12-06T22:46:23Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549209
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-arm64.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876758
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:43Z"
-        digest: sha256:3b495ff738df15bf6ae4485899e47d44a10e90cb9f16c2b5a153fb1ebb56eace
-        download_count: 39
-        id: 644549223
+        created_at: "2026-12-06T22:46:23Z"
+        digest: sha256:a338989f87cebdc0e2aa762063f017b780b4d3112fcc7e3ce7e993062586525f
+        download_count: 1
+        id: 842876775
         label: null
-        name: helm-v3.22.1-darwin-arm64.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawpn
-        size: 870
+        name: helm-v3.22.2-darwin-arm64.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUdn
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:43Z"
+        updated_at: "2026-12-06T22:46:23Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549223
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-arm64.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876775
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:43Z"
-        digest: sha256:730dab21b142283b49e114f0c84ddf66a4fae7f5d9a3e23deebfd65a7fdae8ed
-        download_count: 38
-        id: 644549234
+        created_at: "2026-12-06T22:46:23Z"
+        digest: sha256:4f902d3ff39a24ddc27837c645336529d702bd2e66857088ef0515f9868fc3dc
+        download_count: 1
+        id: 842876789
         label: null
-        name: helm-v3.22.1-darwin-arm64.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawpy
-        size: 870
+        name: helm-v3.22.2-darwin-arm64.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUd1
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:24Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549234
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-darwin-arm64.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876789
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:db6d953f60c1a24c362363d76b251562b2912cde23f1650a29a68f1840ef0f64
-        download_count: 37
-        id: 644549240
+        created_at: "2026-12-06T22:46:24Z"
+        digest: sha256:337ff8e04f29abf5e889558a068632bd7ee7ef41c59b20f0ced1917fb263dbbd
+        download_count: 1
+        id: 842876816
         label: null
-        name: helm-v3.22.1-darwin-arm64.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawp4
-        size: 870
+        name: helm-v3.22.2-darwin-arm64.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUeQ
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:24Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549240
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-386.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876816
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:80a06f07c9b09e727ec2bc3e3cbbc09992954a6a070582f55f061e9f3f86368d
-        download_count: 51
-        id: 644549244
+        created_at: "2026-12-06T22:46:24Z"
+        digest: sha256:f5a9287449916a8ffdf3647bce1ceed3ca6036373732e75e35d3aa160840792b
+        download_count: 1
+        id: 842876832
         label: null
-        name: helm-v3.22.1-linux-386.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawp8
-        size: 870
+        name: helm-v3.22.2-linux-386.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUeg
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:24Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549244
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-386.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876832
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:9f2b58926e70e0a39ff683addf16c003a4e9ce016165fb3a3af0881b55b146c2
-        download_count: 49
-        id: 644549253
+        created_at: "2026-12-06T22:46:24Z"
+        digest: sha256:131e54815a22a86b1a0f79a476f18b6b5c174e84e865f739541cc954ff5b47d3
+        download_count: 1
+        id: 842876852
         label: null
-        name: helm-v3.22.1-linux-386.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawqF
-        size: 870
+        name: helm-v3.22.2-linux-386.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUe0
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:25Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549253
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-386.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876852
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:3b9c799d90391cfa8f2ab934d61b6c07096f7f66f08483a0454843678292159c
-        download_count: 48
-        id: 644549259
+        created_at: "2026-12-06T22:46:25Z"
+        digest: sha256:de8227eebdbf61d398aabe617cb69996dedfbcfe5b2655988e76a2f593ab25b4
+        download_count: 1
+        id: 842876878
         label: null
-        name: helm-v3.22.1-linux-386.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawqL
-        size: 870
+        name: helm-v3.22.2-linux-386.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUfO
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:25Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549259
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-amd64.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876878
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:c52ea522206fabacfd6fd712514bc96af4df8abfaeb544a73dcfcf58acc88d66
-        download_count: 195
-        id: 644549274
+        created_at: "2026-12-06T22:46:25Z"
+        digest: sha256:f581ca11e473201b2cb09d6ee55d32f3de6e3982e29e34bed2c093e81cd1dbb2
+        download_count: 1
+        id: 842876896
         label: null
-        name: helm-v3.22.1-linux-amd64.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawqa
-        size: 870
+        name: helm-v3.22.2-linux-amd64.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUfg
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:44Z"
+        updated_at: "2026-12-06T22:46:25Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549274
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-amd64.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876896
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:44Z"
-        digest: sha256:01a43ceb7462e2dffd8433b276f2519469d8a47839f0ee77b81eeb289ecf3a58
-        download_count: 119
-        id: 644549285
+        created_at: "2026-12-06T22:46:25Z"
+        digest: sha256:2546c8d6a678014b61d075535f3398f8352a3f051f3ab9854326d8e8d8718c67
+        download_count: 1
+        id: 842876903
         label: null
-        name: helm-v3.22.1-linux-amd64.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawql
-        size: 870
+        name: helm-v3.22.2-linux-amd64.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUfn
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:45Z"
+        updated_at: "2026-12-06T22:46:26Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549285
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-amd64.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876903
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:45Z"
-        digest: sha256:8facb849ad98ed8ac301a549e57dae137b941e6fce7aa4932a0818b080edfaf5
-        download_count: 59
-        id: 644549293
+        created_at: "2026-12-06T22:46:26Z"
+        digest: sha256:42c7769706d3f45f1f7bfc32b34d8342ee60d61e8473c77a080b6e8a8cdcb7f9
+        download_count: 1
+        id: 842876918
         label: null
-        name: helm-v3.22.1-linux-amd64.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawqt
-        size: 870
+        name: helm-v3.22.2-linux-amd64.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUf2
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:45Z"
+        updated_at: "2026-12-06T22:46:26Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549293
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876918
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:45Z"
-        digest: sha256:9aef2819a1447f9eff86a22923218567ff71c2734dba7ad3f366826a909dd993
-        download_count: 43
-        id: 644549306
+        created_at: "2026-12-06T22:46:26Z"
+        digest: sha256:b28dde8069dace0a0a11500a0212cd911dc5c378c8e8dd5120765ecd4ff3b0f0
+        download_count: 1
+        id: 842876933
         label: null
-        name: helm-v3.22.1-linux-arm.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawq6
-        size: 870
+        name: helm-v3.22.2-linux-arm.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUgF
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:45Z"
+        updated_at: "2026-12-06T22:46:26Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549306
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876933
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:45Z"
-        digest: sha256:144776c3cce7282e65573d7b99106a710232fe823ee203e6dcdd99853466e7fa
-        download_count: 44
-        id: 644549319
+        created_at: "2026-12-06T22:46:26Z"
+        digest: sha256:429af81d8f300ce8217e897e27237cf358a386dc0e2c21b7c05d09a343c9caa9
+        download_count: 1
+        id: 842876959
         label: null
-        name: helm-v3.22.1-linux-arm.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawrH
-        size: 870
+        name: helm-v3.22.2-linux-arm.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUgf
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:45Z"
+        updated_at: "2026-12-06T22:46:26Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549319
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876959
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:45Z"
-        digest: sha256:1ef84360d15e1ada836bfe096a7b627108c0f496026d9ea2092f387b35467ae2
-        download_count: 43
-        id: 644549327
+        created_at: "2026-12-06T22:46:26Z"
+        digest: sha256:4dd448b53ec0012550bf736a6972ab793e1b3f435e856a3ec7e4877f06f59faa
+        download_count: 1
+        id: 842876992
         label: null
-        name: helm-v3.22.1-linux-arm.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawrP
-        size: 870
+        name: helm-v3.22.2-linux-arm.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUhA
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:45Z"
+        updated_at: "2026-12-06T22:46:27Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549327
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm64.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842876992
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:45Z"
-        digest: sha256:fbbf09489ff132b8d47168d898f3432bf539bc26cb84fba6947afa743958314b
-        download_count: 43
-        id: 644549343
+        created_at: "2026-12-06T22:46:27Z"
+        digest: sha256:f1263b2b165216ef100319b3f1af1c5576ce06d2a0126288fd52536f220f28c7
+        download_count: 1
+        id: 842877015
         label: null
-        name: helm-v3.22.1-linux-arm64.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawrf
-        size: 870
+        name: helm-v3.22.2-linux-arm64.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUhX
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:27Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549343
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm64.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877015
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:19f060c35d49c84eef23aba3570e053200b96a8b37196806456386887964e198
-        download_count: 39
-        id: 644549352
+        created_at: "2026-12-06T22:46:27Z"
+        digest: sha256:c6d260c7565061565d1ba782622c7abb101e6900fc3f8cdbccc4a80c137ca191
+        download_count: 1
+        id: 842877030
         label: null
-        name: helm-v3.22.1-linux-arm64.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawro
-        size: 870
+        name: helm-v3.22.2-linux-arm64.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUhm
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:28Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549352
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-arm64.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877030
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:7055fbe889b009d8ae45f5fd28ccd40092f1b29cbd25251021262126757b3ba2
-        download_count: 34
-        id: 644549358
+        created_at: "2026-12-06T22:46:28Z"
+        digest: sha256:0667a6ed307e39ff4a2da3e53cbc3cd5939b97a875404764987959e948f5cbd7
+        download_count: 1
+        id: 842877078
         label: null
-        name: helm-v3.22.1-linux-arm64.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawru
-        size: 870
+        name: helm-v3.22.2-linux-arm64.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUiW
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:28Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549358
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-ppc64le.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877078
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:6b49c1f43ac0306210c084ff31784114abadf716166ee9add6fe56f495f6b2a4
-        download_count: 45
-        id: 644549365
+        created_at: "2026-12-06T22:46:28Z"
+        digest: sha256:59ea3bac3b89c8ac75a076b15a9d08d33928f286dee6a9bfbc63c0908ea6f0d2
+        download_count: 1
+        id: 842877092
         label: null
-        name: helm-v3.22.1-linux-ppc64le.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawr1
-        size: 870
+        name: helm-v3.22.2-linux-ppc64le.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUik
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:28Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549365
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-ppc64le.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877092
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:6d92a43c2a5b30940ca840926d728d21231333bf52a8b4eb5c54e1bd73104007
-        download_count: 46
-        id: 644549383
+        created_at: "2026-12-06T22:46:28Z"
+        digest: sha256:86eea3de3252c3e6b2ab077d864cee8593af9ef3bd97c0f579b55a1e9a25c7c4
+        download_count: 1
+        id: 842877111
         label: null
-        name: helm-v3.22.1-linux-ppc64le.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawsH
-        size: 870
+        name: helm-v3.22.2-linux-ppc64le.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUi3
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:29Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549383
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-ppc64le.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877111
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:4f0d9b4bb5931edc51b0a564d3023ccd2e80da8bf32f3dd801f835658ca48447
-        download_count: 43
-        id: 644549388
+        created_at: "2026-12-06T22:46:29Z"
+        digest: sha256:506090bea99c511b9e23ac37fc86fe7c672e60cac2daeec0d81615ed44ff6a74
+        download_count: 1
+        id: 842877129
         label: null
-        name: helm-v3.22.1-linux-ppc64le.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawsM
-        size: 870
+        name: helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUjJ
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:46Z"
+        updated_at: "2026-12-06T22:46:29Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549388
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-riscv64.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877129
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:46Z"
-        digest: sha256:9d85478baeeffc7d4dc425b77753a8c7fb50de79eac272786ed6039c3c315538
-        download_count: 45
-        id: 644549404
+        created_at: "2026-12-06T22:46:29Z"
+        digest: sha256:c59e40fd7d96e9c35d1641ac77e823c03aff0df91b0a0deba5ec24b3cc13f64d
+        download_count: 1
+        id: 842877150
         label: null
-        name: helm-v3.22.1-linux-riscv64.tar.gz.asc
-        node_id: RA_kwDOApspmc4mawsc
-        size: 870
+        name: helm-v3.22.2-linux-riscv64.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUje
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:47Z"
+        updated_at: "2026-12-06T22:46:29Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549404
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-riscv64.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877150
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:47Z"
-        digest: sha256:47556d1209ce4d3c84c4005261ae1b9e77fffd7ba2ff9fdd65a7b9ee7de9aae2
-        download_count: 45
-        id: 644549411
+        created_at: "2026-12-06T22:46:29Z"
+        digest: sha256:0b05118ad9aa7e102ac5e8fb46c628e9ca3e4e66cb8e633e7a1b6d7f75b39380
+        download_count: 1
+        id: 842877169
         label: null
-        name: helm-v3.22.1-linux-riscv64.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4mawsj
-        size: 870
+        name: helm-v3.22.2-linux-riscv64.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUjx
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:47Z"
+        updated_at: "2026-12-06T22:46:30Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549411
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-riscv64.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877169
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:47Z"
-        digest: sha256:66572a201d9f5c233c89cccc0ded05da4fb66ecb1fbf30cbbd062be96b2604f7
-        download_count: 44
-        id: 644549425
+        created_at: "2026-12-06T22:46:30Z"
+        digest: sha256:ed93f76222af6cdb6ff4f80d5b88749601dd3a8eef353cc4c56014ed4bf30714
+        download_count: 1
+        id: 842877196
         label: null
-        name: helm-v3.22.1-linux-riscv64.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawsx
-        size: 870
+        name: helm-v3.22.2-linux-riscv64.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUkM
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:47Z"
+        updated_at: "2026-12-06T22:46:30Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549425
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-s390x.tar.gz.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877196
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:47Z"
-        digest: sha256:c81ef6aed47d394c91299d828059600c8677efd162ce8a57524c1b288e5bb3a5
-        download_count: 43
-        id: 644549430
+        created_at: "2026-12-06T22:46:30Z"
+        digest: sha256:1d614496da1730ade81a805b6b278f4c2b22161c07e8aba63b02af852661174f
+        download_count: 1
+        id: 842877220
         label: null
-        name: helm-v3.22.1-linux-s390x.tar.gz.asc
-        node_id: RA_kwDOApspmc4maws2
-        size: 870
+        name: helm-v3.22.2-linux-s390x.tar.gz.asc
+        node_id: RA_kwDOApspmc4yPUkk
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:47Z"
+        updated_at: "2026-12-06T22:46:30Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549430
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-s390x.tar.gz.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877220
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:47Z"
-        digest: sha256:66eb00f80431c1dea1ccc3ab7691d35347a8bf13539e4b79c7b82637f9419531
-        download_count: 43
-        id: 644549432
+        created_at: "2026-12-06T22:46:30Z"
+        digest: sha256:e9a0423d8cefc8598e9e20afeeb462a5501f64a83f870b6f10ad1c287783727e
+        download_count: 0
+        id: 842877236
         label: null
-        name: helm-v3.22.1-linux-s390x.tar.gz.sha256.asc
-        node_id: RA_kwDOApspmc4maws4
-        size: 870
+        name: helm-v3.22.2-linux-s390x.tar.gz.sha256.asc
+        node_id: RA_kwDOApspmc4yPUk0
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:47Z"
+        updated_at: "2026-12-06T22:46:31Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549432
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-linux-s390x.tar.gz.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877236
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:47Z"
-        digest: sha256:dec5f765a3b387c683e8e40a283b43c0968807e216829552e4b1b253a6bfc67e
-        download_count: 44
-        id: 644549439
+        created_at: "2026-12-06T22:46:31Z"
+        digest: sha256:0a68b5aa691ac126d21519464ce3c8ddd79b65cb9f3d55d7e931432e645d51c2
+        download_count: 1
+        id: 842877254
         label: null
-        name: helm-v3.22.1-linux-s390x.tar.gz.sha256sum.asc
-        node_id: RA_kwDOApspmc4maws_
-        size: 870
+        name: helm-v3.22.2-linux-s390x.tar.gz.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUlG
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:31Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549439
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-amd64.zip.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877254
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:bc6ef4c39a618df9388dad481a1268285dbbc9b4918704c554023439cea07c62
-        download_count: 54
-        id: 644549450
+        created_at: "2026-12-06T22:46:31Z"
+        digest: sha256:664cea71d079dcbfedb583ee626617f1eeafc57cf08ff822c2151384ebb54a9d
+        download_count: 0
+        id: 842877280
         label: null
-        name: helm-v3.22.1-windows-amd64.zip.asc
-        node_id: RA_kwDOApspmc4mawtK
-        size: 870
+        name: helm-v3.22.2-windows-amd64.zip.asc
+        node_id: RA_kwDOApspmc4yPUlg
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:31Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549450
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-amd64.zip.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877280
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:7396a38902529b968baf910ea507ee10503d9b5710301f158c4d23fdb27718dd
-        download_count: 53
-        id: 644549454
+        created_at: "2026-12-06T22:46:31Z"
+        digest: sha256:3abb69476677705fb838103da352b6ed18d98ed047be081a8eb7265c7a7b5cc8
+        download_count: 0
+        id: 842877294
         label: null
-        name: helm-v3.22.1-windows-amd64.zip.sha256.asc
-        node_id: RA_kwDOApspmc4mawtO
-        size: 870
+        name: helm-v3.22.2-windows-amd64.zip.sha256.asc
+        node_id: RA_kwDOApspmc4yPUlu
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:31Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549454
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-amd64.zip.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877294
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:7321974a4fda50504fec1bb14dc8ee293c45f4ceb4d138aa337cf9005e37e09d
-        download_count: 52
-        id: 644549461
+        created_at: "2026-12-06T22:46:31Z"
+        digest: sha256:167f1d0bf611fe860a341ddf732fa583087183074208e61f93e25697787e560a
+        download_count: 0
+        id: 842877309
         label: null
-        name: helm-v3.22.1-windows-amd64.zip.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawtV
-        size: 870
+        name: helm-v3.22.2-windows-amd64.zip.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUl9
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:32Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549461
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-arm64.zip.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877309
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:466d0954695cf72820412a8a73090915188d5f12d3417ceae08e662fd455c3c8
-        download_count: 32
-        id: 644549469
+        created_at: "2026-12-06T22:46:32Z"
+        digest: sha256:c19b41f7e76a9d66d133b197995963fbe0caea215875bd2b1a8f0dc3ce325d74
+        download_count: 0
+        id: 842877332
         label: null
-        name: helm-v3.22.1-windows-arm64.zip.asc
-        node_id: RA_kwDOApspmc4mawtd
-        size: 870
+        name: helm-v3.22.2-windows-arm64.zip.asc
+        node_id: RA_kwDOApspmc4yPUmU
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:32Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549469
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-arm64.zip.sha256.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877332
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.sha256.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:a54986a9fd0918a244f93e521b36d8de0fa77aad77fdd62fa291f758a0ea879d
-        download_count: 34
-        id: 644549476
+        created_at: "2026-12-06T22:46:32Z"
+        digest: sha256:9327fa414d75cb50fe626209a7078a710c27bab588eef0d25915bcb43fdd5643
+        download_count: 0
+        id: 842877357
         label: null
-        name: helm-v3.22.1-windows-arm64.zip.sha256.asc
-        node_id: RA_kwDOApspmc4mawtk
-        size: 870
+        name: helm-v3.22.2-windows-arm64.zip.sha256.asc
+        node_id: RA_kwDOApspmc4yPUmt
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:48Z"
+        updated_at: "2026-12-06T22:46:32Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549476
-      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.1/helm-v3.22.1-windows-arm64.zip.sha256sum.asc
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877357
+      - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.sha256sum.asc
         content_type: application/octet-stream
-        created_at: "2026-10-15T17:01:48Z"
-        digest: sha256:c0a1c7d3fad825b8fd0c3a1415e86e0dbf6569e5c2c111713de766546b925290
-        download_count: 32
-        id: 644549482
+        created_at: "2026-12-06T22:46:32Z"
+        digest: sha256:6d5ceac84e316b1399cc4916915ad78a95002a5a632b94785a09faa74e5a40aa
+        download_count: 0
+        id: 842877377
         label: null
-        name: helm-v3.22.1-windows-arm64.zip.sha256sum.asc
-        node_id: RA_kwDOApspmc4mawtq
-        size: 870
+        name: helm-v3.22.2-windows-arm64.zip.sha256sum.asc
+        node_id: RA_kwDOApspmc4yPUnB
+        size: 265
         state: uploaded
-        updated_at: "2026-10-15T17:01:49Z"
+        updated_at: "2026-12-06T22:46:33Z"
         uploader:
-          avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-          events_url: https://api.github.com/users/scottrigby/events{/privacy}
-          followers_url: https://api.github.com/users/scottrigby/followers
-          following_url: https://api.github.com/users/scottrigby/following{/other_user}
-          gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+          avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+          events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+          followers_url: https://api.github.com/users/gjenkins8/followers
+          following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+          gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
           gravatar_id: ""
-          html_url: https://github.com/scottrigby
-          id: 407675
-          login: scottrigby
-          node_id: MDQ6VXNlcjQwNzY3NQ==
-          organizations_url: https://api.github.com/users/scottrigby/orgs
-          received_events_url: https://api.github.com/users/scottrigby/received_events
-          repos_url: https://api.github.com/users/scottrigby/repos
+          html_url: https://github.com/gjenkins8
+          id: 2787248
+          login: gjenkins8
+          node_id: MDQ6VXNlcjI3ODcyNDg=
+          organizations_url: https://api.github.com/users/gjenkins8/orgs
+          received_events_url: https://api.github.com/users/gjenkins8/received_events
+          repos_url: https://api.github.com/users/gjenkins8/repos
           site_admin: false
-          starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-          subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+          starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+          subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
           type: User
-          url: https://api.github.com/users/scottrigby
+          url: https://api.github.com/users/gjenkins8
           user_view_type: public
-        url: https://api.github.com/repos/helm/helm/releases/assets/644549482
-      assets_url: https://api.github.com/repos/helm/helm/releases/414060543/assets
+        url: https://api.github.com/repos/helm/helm/releases/assets/842877377
+      assets_url: https://api.github.com/repos/helm/helm/releases/471602209/assets
       author:
-        avatar_url: https://avatars.githubusercontent.com/u/407675?v=4
-        events_url: https://api.github.com/users/scottrigby/events{/privacy}
-        followers_url: https://api.github.com/users/scottrigby/followers
-        following_url: https://api.github.com/users/scottrigby/following{/other_user}
-        gists_url: https://api.github.com/users/scottrigby/gists{/gist_id}
+        avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+        events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+        followers_url: https://api.github.com/users/gjenkins8/followers
+        following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+        gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
         gravatar_id: ""
-        html_url: https://github.com/scottrigby
-        id: 407675
-        login: scottrigby
-        node_id: MDQ6VXNlcjQwNzY3NQ==
-        organizations_url: https://api.github.com/users/scottrigby/orgs
-        received_events_url: https://api.github.com/users/scottrigby/received_events
-        repos_url: https://api.github.com/users/scottrigby/repos
+        html_url: https://github.com/gjenkins8
+        id: 2787248
+        login: gjenkins8
+        node_id: MDQ6VXNlcjI3ODcyNDg=
+        organizations_url: https://api.github.com/users/gjenkins8/orgs
+        received_events_url: https://api.github.com/users/gjenkins8/received_events
+        repos_url: https://api.github.com/users/gjenkins8/repos
         site_admin: false
-        starred_url: https://api.github.com/users/scottrigby/starred{/owner}{/repo}
-        subscriptions_url: https://api.github.com/users/scottrigby/subscriptions
+        starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+        subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
         type: User
-        url: https://api.github.com/users/scottrigby
+        url: https://api.github.com/users/gjenkins8
         user_view_type: public
-      body: "Helm v3.22.1 is a patch release. Users are encouraged to upgrade for
-        the best experience.\r\n\r\nThe community keeps growing, and we'd love to
-        see you there!\r\n\r\n- Join the discussion in [Kubernetes Slack](https://kubernetes.slack.com):\r\n
-        \ -  for questions and just to hang out\r\n  -  for discussing PRs, code,
-        and bugs\r\n- Hang out at the Public Developer Call: Thursday, 9:30 Pacific
-        via [Zoom](https://zoom-lfx.platform.linuxfoundation.org/meeting/91295593969?password=17825db5-c698-44cc-9f00-ef1f61f5d3fb)\r\n-
-        Test, debug, and contribute charts: [ArtifactHub/packages](https://artifacthub.io/packages/search?kind=0)\r\n\r\n##
-        Notable Changes\r\n\r\n- Bumps dependencies to remove Go package vulnerabilities\r\n-
-        Updates the k8s.io Go packages\r\n\r\n## Installation and Upgrading\r\n\r\nDownload
-        Helm v3.22.1. The common platform binaries are here:\r\n\r\n- [MacOS amd64](https://get.helm.sh/helm-v3.22.1-darwin-amd64.tar.gz)
-        ([checksum](https://get.helm.sh/helm-v3.22.1-darwin-amd64.tar.gz.sha256sum)
-        / cf850a81b908f8eef0331e6b18776da2767bcac639ca84472311dad20008495c)\r\n- [MacOS
-        arm64](https://get.helm.sh/helm-v3.22.1-darwin-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-darwin-arm64.tar.gz.sha256sum)
-        / e73da8a0b0d5193774fdff17ce6319c7436bb22ee229b45fd64f3c40368c753a)\r\n- [Linux
-        amd64](https://get.helm.sh/helm-v3.22.1-linux-amd64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-amd64.tar.gz.sha256sum)
-        / 896cf63684a42a723d61c980369d6e588330927deb13676ca0d85006dd6da0ea)\r\n- [Linux
-        arm](https://get.helm.sh/helm-v3.22.1-linux-arm.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-arm.tar.gz.sha256sum)
-        / a1563d16cf9537db798116d5647ad0ef8cf963fa7cbbe24d8db534250273cccc)\r\n- [Linux
-        arm64](https://get.helm.sh/helm-v3.22.1-linux-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-arm64.tar.gz.sha256sum)
-        / 4c29e286b279d170fa048ddfc3e4e83dcd069ca9c52102766ba672d7149e694d)\r\n- [Linux
-        i386](https://get.helm.sh/helm-v3.22.1-linux-386.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-386.tar.gz.sha256sum)
-        / 67b35ee3d31fa93b7ca5884e71beef3c3b5d9bab46ead792081ed2b6131d73c5)\r\n- [Linux
-        ppc64le](https://get.helm.sh/helm-v3.22.1-linux-ppc64le.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-ppc64le.tar.gz.sha256sum)
-        / 48a9711b69f0b63504f710ba18766dd5f5424fe380e67304aa3c89e1c0b97b5c)\r\n- [Linux
-        s390x](https://get.helm.sh/helm-v3.22.1-linux-s390x.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-s390x.tar.gz.sha256sum)
-        / ef039296b433a0a6965fdf55f4ee0ad50e3d94bb70a77e4896309406c9bc8fab)\r\n- [Linux
-        riscv64](https://get.helm.sh/helm-v3.22.1-linux-riscv64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.1-linux-riscv64.tar.gz.sha256sum)
-        / 960ca50df1eb70a50a8cb90fc67573cf047239fc0b72f63514a534e4f2e2ef32)\r\n- [Windows
-        amd64](https://get.helm.sh/helm-v3.22.1-windows-amd64.zip) ([checksum](https://get.helm.sh/helm-v3.22.1-windows-amd64.zip.sha256sum)
-        / 32ce9f4509b81782c9740898c43946e1f97c4d93ec5d10222c9b6eeec21ea043)\r\n- [Windows
-        arm64](https://get.helm.sh/helm-v3.22.1-windows-arm64.zip) ([checksum](https://get.helm.sh/helm-v3.22.1-windows-arm64.zip.sha256sum)
-        / 10104b049309d4c751bca88254843e16edd84141411f63503f10845ea33cbd2f)\r\n\r\nThis
-        release was signed with `208D D36E D5BB 3745 A167 43A4 C7C6 FBB5 B91C 1155`
-        and can be found at @scottrigby [keybase account](https://keybase.io/r6by).
-        Please use the attached signatures for verifying this release using `gpg`.\r\n\r\nThe
+      body: "Helm v3.22.2 is a security release. Users are encouraged to upgrade to
+        mitigate reported security vulnerabilities.\r\n\r\nThe community keeps growing,
+        and we'd love to see you there!\r\n\r\n- Join the discussion in [Kubernetes
+        Slack](https://kubernetes.slack.com):\r\n  -  for questions and just to hang
+        out\r\n  -  for discussing PRs, code, and bugs\r\n- Test, debug, and contribute
+        charts: [ArtifactHub/packages](https://artifacthub.io/packages/search?kind=0)\r\n\r\n##
+        Notable Changes\r\n\r\nPlease see the related GHSA's for full details:\r\n\r\nhttps://github.com/helm/helm/security/advisories/GHSA-2hw7-vh8c-mm54\r\nhttps://github.com/helm/helm/security/advisories/GHSA-93vf-7wpc-3qjq\r\nhttps://github.com/helm/helm/security/advisories/GHSA-7jrj-346p-74mh\r\nhttps://github.com/helm/helm/security/advisories/GHSA-pc4m-vgvp-h97q\r\nhttps://github.com/helm/helm/security/advisories/GHSA-57p9-mwjh-ccg7\r\nhttps://github.com/helm/helm/security/advisories/GHSA-qjw6-785x-f32h\r\n\r\n(a
+        blog post will be written with an overview and these release notes updated
+        with the link once published)\r\n\r\n## Installation and Upgrading\r\n\r\nDownload
+        Helm v3.22.2. The common platform binaries are here:\r\n\r\n- [MacOS amd64](https://get.helm.sh/helm-v3.22.2-darwin-amd64.tar.gz)
+        ([checksum](https://get.helm.sh/helm-v3.22.2-darwin-amd64.tar.gz.sha256sum)
+        / 207f2af3587941c4556e78ed8ef00ec6cefd0c4bb9e467aed7e468c2038b7896)\r\n- [MacOS
+        arm64](https://get.helm.sh/helm-v3.22.2-darwin-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-darwin-arm64.tar.gz.sha256sum)
+        / b27f240a5dd58a5a13173b90427fcd6a231f99dc8f3a5ae0246bac3766d0f189)\r\n- [Linux
+        amd64](https://get.helm.sh/helm-v3.22.2-linux-amd64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-amd64.tar.gz.sha256sum)
+        / ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd)\r\n- [Linux
+        arm](https://get.helm.sh/helm-v3.22.2-linux-arm.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-arm.tar.gz.sha256sum)
+        / 268c5dcf8dfe561a43d706bcdb8b93bd0ee8702682f2c8e6b371f222dd67dfdd)\r\n- [Linux
+        arm64](https://get.helm.sh/helm-v3.22.2-linux-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-arm64.tar.gz.sha256sum)
+        / 1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d)\r\n- [Linux
+        i386](https://get.helm.sh/helm-v3.22.2-linux-386.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-386.tar.gz.sha256sum)
+        / 002dd6526e704e8b68ee072aca9346cda8409c1fe3983a562f0531ae47341edb)\r\n- [Linux
+        ppc64le](https://get.helm.sh/helm-v3.22.2-linux-ppc64le.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum)
+        / 05ca6746929e80b7589ae91cdbf4973535b0e59f4f873c12ea963cdd78a801dd)\r\n- [Linux
+        s390x](https://get.helm.sh/helm-v3.22.2-linux-s390x.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-s390x.tar.gz.sha256sum)
+        / 4e4ad2436aa02594613d2e51b840d66869d2cd4ec22cd4d9f044f53df2cb0c1c)\r\n- [Linux
+        riscv64](https://get.helm.sh/helm-v3.22.2-linux-riscv64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-riscv64.tar.gz.sha256sum)
+        / 3c941a1becda174203557ecd9d347e0c089192d8f87b876430923176fb5d2379)\r\n- [Windows
+        amd64](https://get.helm.sh/helm-v3.22.2-windows-amd64.zip) ([checksum](https://get.helm.sh/helm-v3.22.2-windows-amd64.zip.sha256sum)
+        / 2e61fef33f1cf2ba7ec08e6d17b7863d5b1ce1a008bef8a5077237fedce1e33d)\r\n- [Windows
+        arm64](https://get.helm.sh/helm-v3.22.2-windows-arm64.zip) ([checksum](https://get.helm.sh/helm-v3.22.2-windows-arm64.zip.sha256sum)
+        / e27ce6fbff78c6fc010e7fa670cf1a07f699fbb2ce2fb70377b153dc023e42da)\r\n\r\nThe
         [Quickstart Guide](https://helm.sh/docs/intro/quickstart/) will get you going
         from there. For **upgrade instructions** or detailed installation notes, check
         the [install guide](https://helm.sh/docs/intro/install/). You can also use
         a [script to install](https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3)
-        on any system with `bash`.\r\n\r\n## What's Next\r\n\r\n- 4.3.2 and 3.22.2
-        are the next patch releases scheduled for November 11, 2026\r\n- 4.4.0 is
-        the next minor release scheduled for January 13, 2027. There will be no further
-        Helm 3 minor releases (see https://helm.sh/blog/helm-v3-end-of-life)\r\n\r\n##
-        Changelog\r\n\r\n- chore(deps): bump github.com/distribution/distribution/v3
-        (#32697) d6c1a0e4027caa6abc7892e7ea9f0cda7447baa3 (dependabot[bot])\r\n- [v3]
-        chore(deps): bump k8s.io group to v0.37.1 (#32761) 2c7472f482d9fe255e5cd51feb51eaab18df198f
-        (Scott Rigby)\r\n- [v3] chore(deps): bump go.opentelemetry.io/otel/exporters/otlp/otlptrace
-        otlptracegrpc and otlptracehttp to v1.45.0 (#32760) 8d91c8f55d86b62091d25f9f688bc26d51a98dbb
-        (Scott Rigby)\r\n- chore(deps): bump golang.org/x/net to v0.60.0 for GO-2026-6617
-        GO-2026-6612 GO-2026-6611 GO-2026-6610 GO-2026-6603 (#32759) 13edc4f2fd73578fc517f7050e3ca4ef6af7e289
-        (Scott Rigby)"
-      created_at: "2026-10-15T16:30:40Z"
+        on any system with `bash`.\r\n\r\n## What's Next\r\n\r\n- 3.22.3 will contain
+        only bug fixes.\r\n- 3.23.2 is the next feature release. This release will
+        focus on ...\r\n\r\n## Changelog\r\n\r\n- [dev-v3] test(registry): don't assume
+        an empty credentials store in EmptyScopeMatchesNothing (#33020) 408a02119ceab973b89c93f17bd2b00400dc9ae5
+        (George Jenkins)\r\n- Merge commit from fork 3b71ceed15ea004717eaa555769055481ee8c4ab
+        (George Jenkins)\r\n- Merge commit from fork 1e0e31de213d51003070bf1beb1b924bd2fcd1d6
+        (George Jenkins)\r\n- Merge commit from fork a9678682974aaa4e403b829b1e74b744939213b8
+        (Andrew Block)\r\n- Merge commit from fork b27c788c97e746d9e6589d0b3463cd9491780354
+        (George Jenkins)\r\n- Merge commit from fork a11dcb48e680ba7e721a29092b1b97cc0be2a14c
+        (George Jenkins)\r\n- Merge commit from fork 0d8770aee947b79efe57615800b2214eebf7bcae
+        (George Jenkins)\r\n\r\n**Full Changelog**: https://github.com/helm/helm/compare/v3.22.1...v3.22.2"
+      created_at: "2026-12-06T22:26:14Z"
       draft: false
-      html_url: https://github.com/helm/helm/releases/tag/v3.22.1
-      id: 414060543
+      html_url: https://github.com/helm/helm/releases/tag/v3.22.2
+      id: 471602209
       immutable: true
-      mentions_count: 1
-      name: Helm v3.22.1
-      node_id: RE_kwDOApspmc4Yrg__
+      name: Helm v3.22.2
+      node_id: RE_kwDOApspmc4cHBQh
       prerelease: false
-      published_at: "2026-10-15T17:02:01Z"
-      reactions:
-        "+1": 2
-        "-1": 0
-        confused: 0
-        eyes: 1
-        heart: 0
-        hooray: 0
-        laugh: 0
-        rocket: 0
-        total_count: 3
-        url: https://api.github.com/repos/helm/helm/releases/414060543/reactions
-      tag_name: v3.22.1
-      tarball_url: https://api.github.com/repos/helm/helm/tarball/v3.22.1
+      published_at: "2026-12-06T22:46:42Z"
+      tag_name: v3.22.2
+      tarball_url: https://api.github.com/repos/helm/helm/tarball/v3.22.2
       target_commitish: main
-      updated_at: "2026-10-15T17:02:01Z"
-      upload_url: https://uploads.github.com/repos/helm/helm/releases/414060543/assets{?name,label}
-      url: https://api.github.com/repos/helm/helm/releases/414060543
-      zipball_url: https://api.github.com/repos/helm/helm/zipball/v3.22.1
+      updated_at: "2026-12-06T22:46:42Z"
+      upload_url: https://uploads.github.com/repos/helm/helm/releases/471602209/assets{?name,label}
+      url: https://api.github.com/repos/helm/helm/releases/471602209
+      zipball_url: https://api.github.com/repos/helm/helm/zipball/v3.22.2
   helmfile:
     version: 1.8.7
     previousVersion: 1.8.6
@@ -6572,6 +6557,1185 @@ meta:
           upload_url: https://uploads.github.com/repos/helm/helm/releases/414060543/assets{?name,label}
           url: https://api.github.com/repos/helm/helm/releases/414060543
           zipball_url: https://api.github.com/repos/helm/helm/zipball/v3.22.1
+      3.22.2:
+        githubRelease:
+          assets:
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:20Z"
+            digest: sha256:1374c1fcba9da414773e334048bbea14f74aab0e1a91a67e53c7a15548919f83
+            download_count: 1
+            id: 842876652
+            label: null
+            name: helm-v3.22.2-darwin-amd64.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUbs
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:23Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876652
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:22Z"
+            digest: sha256:412aa5cb03702ee86f192bb123cec4e83b38b9c5d057934c32b257e673f47975
+            download_count: 1
+            id: 842876743
+            label: null
+            name: helm-v3.22.2-darwin-amd64.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUdH
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:23Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876743
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-amd64.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:23Z"
+            digest: sha256:089c09e0c5181259c119f29ef4a8906f1789ffefd4051997cda330dc338a8908
+            download_count: 1
+            id: 842876758
+            label: null
+            name: helm-v3.22.2-darwin-amd64.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUdW
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:23Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876758
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:23Z"
+            digest: sha256:a338989f87cebdc0e2aa762063f017b780b4d3112fcc7e3ce7e993062586525f
+            download_count: 1
+            id: 842876775
+            label: null
+            name: helm-v3.22.2-darwin-arm64.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUdn
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:23Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876775
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:23Z"
+            digest: sha256:4f902d3ff39a24ddc27837c645336529d702bd2e66857088ef0515f9868fc3dc
+            download_count: 1
+            id: 842876789
+            label: null
+            name: helm-v3.22.2-darwin-arm64.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUd1
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:24Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876789
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-darwin-arm64.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:24Z"
+            digest: sha256:337ff8e04f29abf5e889558a068632bd7ee7ef41c59b20f0ced1917fb263dbbd
+            download_count: 1
+            id: 842876816
+            label: null
+            name: helm-v3.22.2-darwin-arm64.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUeQ
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:24Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876816
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:24Z"
+            digest: sha256:f5a9287449916a8ffdf3647bce1ceed3ca6036373732e75e35d3aa160840792b
+            download_count: 1
+            id: 842876832
+            label: null
+            name: helm-v3.22.2-linux-386.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUeg
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:24Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876832
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:24Z"
+            digest: sha256:131e54815a22a86b1a0f79a476f18b6b5c174e84e865f739541cc954ff5b47d3
+            download_count: 1
+            id: 842876852
+            label: null
+            name: helm-v3.22.2-linux-386.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUe0
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:25Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876852
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-386.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:25Z"
+            digest: sha256:de8227eebdbf61d398aabe617cb69996dedfbcfe5b2655988e76a2f593ab25b4
+            download_count: 1
+            id: 842876878
+            label: null
+            name: helm-v3.22.2-linux-386.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUfO
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:25Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876878
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:25Z"
+            digest: sha256:f581ca11e473201b2cb09d6ee55d32f3de6e3982e29e34bed2c093e81cd1dbb2
+            download_count: 1
+            id: 842876896
+            label: null
+            name: helm-v3.22.2-linux-amd64.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUfg
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:25Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876896
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:25Z"
+            digest: sha256:2546c8d6a678014b61d075535f3398f8352a3f051f3ab9854326d8e8d8718c67
+            download_count: 1
+            id: 842876903
+            label: null
+            name: helm-v3.22.2-linux-amd64.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUfn
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:26Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876903
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-amd64.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:26Z"
+            digest: sha256:42c7769706d3f45f1f7bfc32b34d8342ee60d61e8473c77a080b6e8a8cdcb7f9
+            download_count: 1
+            id: 842876918
+            label: null
+            name: helm-v3.22.2-linux-amd64.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUf2
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:26Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876918
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:26Z"
+            digest: sha256:b28dde8069dace0a0a11500a0212cd911dc5c378c8e8dd5120765ecd4ff3b0f0
+            download_count: 1
+            id: 842876933
+            label: null
+            name: helm-v3.22.2-linux-arm.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUgF
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:26Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876933
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:26Z"
+            digest: sha256:429af81d8f300ce8217e897e27237cf358a386dc0e2c21b7c05d09a343c9caa9
+            download_count: 1
+            id: 842876959
+            label: null
+            name: helm-v3.22.2-linux-arm.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUgf
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:26Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876959
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:26Z"
+            digest: sha256:4dd448b53ec0012550bf736a6972ab793e1b3f435e856a3ec7e4877f06f59faa
+            download_count: 1
+            id: 842876992
+            label: null
+            name: helm-v3.22.2-linux-arm.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUhA
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:27Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842876992
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:27Z"
+            digest: sha256:f1263b2b165216ef100319b3f1af1c5576ce06d2a0126288fd52536f220f28c7
+            download_count: 1
+            id: 842877015
+            label: null
+            name: helm-v3.22.2-linux-arm64.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUhX
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:27Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877015
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:27Z"
+            digest: sha256:c6d260c7565061565d1ba782622c7abb101e6900fc3f8cdbccc4a80c137ca191
+            download_count: 1
+            id: 842877030
+            label: null
+            name: helm-v3.22.2-linux-arm64.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUhm
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:28Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877030
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-arm64.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:28Z"
+            digest: sha256:0667a6ed307e39ff4a2da3e53cbc3cd5939b97a875404764987959e948f5cbd7
+            download_count: 1
+            id: 842877078
+            label: null
+            name: helm-v3.22.2-linux-arm64.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUiW
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:28Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877078
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:28Z"
+            digest: sha256:59ea3bac3b89c8ac75a076b15a9d08d33928f286dee6a9bfbc63c0908ea6f0d2
+            download_count: 1
+            id: 842877092
+            label: null
+            name: helm-v3.22.2-linux-ppc64le.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUik
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:28Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877092
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:28Z"
+            digest: sha256:86eea3de3252c3e6b2ab077d864cee8593af9ef3bd97c0f579b55a1e9a25c7c4
+            download_count: 1
+            id: 842877111
+            label: null
+            name: helm-v3.22.2-linux-ppc64le.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUi3
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:29Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877111
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:29Z"
+            digest: sha256:506090bea99c511b9e23ac37fc86fe7c672e60cac2daeec0d81615ed44ff6a74
+            download_count: 1
+            id: 842877129
+            label: null
+            name: helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUjJ
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:29Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877129
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:29Z"
+            digest: sha256:c59e40fd7d96e9c35d1641ac77e823c03aff0df91b0a0deba5ec24b3cc13f64d
+            download_count: 1
+            id: 842877150
+            label: null
+            name: helm-v3.22.2-linux-riscv64.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUje
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:29Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877150
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:29Z"
+            digest: sha256:0b05118ad9aa7e102ac5e8fb46c628e9ca3e4e66cb8e633e7a1b6d7f75b39380
+            download_count: 1
+            id: 842877169
+            label: null
+            name: helm-v3.22.2-linux-riscv64.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUjx
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:30Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877169
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-riscv64.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:30Z"
+            digest: sha256:ed93f76222af6cdb6ff4f80d5b88749601dd3a8eef353cc4c56014ed4bf30714
+            download_count: 1
+            id: 842877196
+            label: null
+            name: helm-v3.22.2-linux-riscv64.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUkM
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:30Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877196
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:30Z"
+            digest: sha256:1d614496da1730ade81a805b6b278f4c2b22161c07e8aba63b02af852661174f
+            download_count: 1
+            id: 842877220
+            label: null
+            name: helm-v3.22.2-linux-s390x.tar.gz.asc
+            node_id: RA_kwDOApspmc4yPUkk
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:30Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877220
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:30Z"
+            digest: sha256:e9a0423d8cefc8598e9e20afeeb462a5501f64a83f870b6f10ad1c287783727e
+            download_count: 0
+            id: 842877236
+            label: null
+            name: helm-v3.22.2-linux-s390x.tar.gz.sha256.asc
+            node_id: RA_kwDOApspmc4yPUk0
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:31Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877236
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-linux-s390x.tar.gz.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:31Z"
+            digest: sha256:0a68b5aa691ac126d21519464ce3c8ddd79b65cb9f3d55d7e931432e645d51c2
+            download_count: 1
+            id: 842877254
+            label: null
+            name: helm-v3.22.2-linux-s390x.tar.gz.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUlG
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:31Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877254
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:31Z"
+            digest: sha256:664cea71d079dcbfedb583ee626617f1eeafc57cf08ff822c2151384ebb54a9d
+            download_count: 0
+            id: 842877280
+            label: null
+            name: helm-v3.22.2-windows-amd64.zip.asc
+            node_id: RA_kwDOApspmc4yPUlg
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:31Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877280
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:31Z"
+            digest: sha256:3abb69476677705fb838103da352b6ed18d98ed047be081a8eb7265c7a7b5cc8
+            download_count: 0
+            id: 842877294
+            label: null
+            name: helm-v3.22.2-windows-amd64.zip.sha256.asc
+            node_id: RA_kwDOApspmc4yPUlu
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:31Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877294
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-amd64.zip.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:31Z"
+            digest: sha256:167f1d0bf611fe860a341ddf732fa583087183074208e61f93e25697787e560a
+            download_count: 0
+            id: 842877309
+            label: null
+            name: helm-v3.22.2-windows-amd64.zip.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUl9
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:32Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877309
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:32Z"
+            digest: sha256:c19b41f7e76a9d66d133b197995963fbe0caea215875bd2b1a8f0dc3ce325d74
+            download_count: 0
+            id: 842877332
+            label: null
+            name: helm-v3.22.2-windows-arm64.zip.asc
+            node_id: RA_kwDOApspmc4yPUmU
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:32Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877332
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.sha256.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:32Z"
+            digest: sha256:9327fa414d75cb50fe626209a7078a710c27bab588eef0d25915bcb43fdd5643
+            download_count: 0
+            id: 842877357
+            label: null
+            name: helm-v3.22.2-windows-arm64.zip.sha256.asc
+            node_id: RA_kwDOApspmc4yPUmt
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:32Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877357
+          - browser_download_url: https://github.com/helm/helm/releases/download/v3.22.2/helm-v3.22.2-windows-arm64.zip.sha256sum.asc
+            content_type: application/octet-stream
+            created_at: "2026-12-06T22:46:32Z"
+            digest: sha256:6d5ceac84e316b1399cc4916915ad78a95002a5a632b94785a09faa74e5a40aa
+            download_count: 0
+            id: 842877377
+            label: null
+            name: helm-v3.22.2-windows-arm64.zip.sha256sum.asc
+            node_id: RA_kwDOApspmc4yPUnB
+            size: 265
+            state: uploaded
+            updated_at: "2026-12-06T22:46:33Z"
+            uploader:
+              avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+              events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+              followers_url: https://api.github.com/users/gjenkins8/followers
+              following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+              gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+              gravatar_id: ""
+              html_url: https://github.com/gjenkins8
+              id: 2787248
+              login: gjenkins8
+              node_id: MDQ6VXNlcjI3ODcyNDg=
+              organizations_url: https://api.github.com/users/gjenkins8/orgs
+              received_events_url: https://api.github.com/users/gjenkins8/received_events
+              repos_url: https://api.github.com/users/gjenkins8/repos
+              site_admin: false
+              starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+              subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+              type: User
+              url: https://api.github.com/users/gjenkins8
+              user_view_type: public
+            url: https://api.github.com/repos/helm/helm/releases/assets/842877377
+          assets_url: https://api.github.com/repos/helm/helm/releases/471602209/assets
+          author:
+            avatar_url: https://avatars.githubusercontent.com/u/2787248?v=4
+            events_url: https://api.github.com/users/gjenkins8/events{/privacy}
+            followers_url: https://api.github.com/users/gjenkins8/followers
+            following_url: https://api.github.com/users/gjenkins8/following{/other_user}
+            gists_url: https://api.github.com/users/gjenkins8/gists{/gist_id}
+            gravatar_id: ""
+            html_url: https://github.com/gjenkins8
+            id: 2787248
+            login: gjenkins8
+            node_id: MDQ6VXNlcjI3ODcyNDg=
+            organizations_url: https://api.github.com/users/gjenkins8/orgs
+            received_events_url: https://api.github.com/users/gjenkins8/received_events
+            repos_url: https://api.github.com/users/gjenkins8/repos
+            site_admin: false
+            starred_url: https://api.github.com/users/gjenkins8/starred{/owner}{/repo}
+            subscriptions_url: https://api.github.com/users/gjenkins8/subscriptions
+            type: User
+            url: https://api.github.com/users/gjenkins8
+            user_view_type: public
+          body: "Helm v3.22.2 is a security release. Users are encouraged to upgrade
+            to mitigate reported security vulnerabilities.\r\n\r\nThe community keeps
+            growing, and we'd love to see you there!\r\n\r\n- Join the discussion
+            in [Kubernetes Slack](https://kubernetes.slack.com):\r\n  -  for questions
+            and just to hang out\r\n  -  for discussing PRs, code, and bugs\r\n- Test,
+            debug, and contribute charts: [ArtifactHub/packages](https://artifacthub.io/packages/search?kind=0)\r\n\r\n##
+            Notable Changes\r\n\r\nPlease see the related GHSA's for full details:\r\n\r\nhttps://github.com/helm/helm/security/advisories/GHSA-2hw7-vh8c-mm54\r\nhttps://github.com/helm/helm/security/advisories/GHSA-93vf-7wpc-3qjq\r\nhttps://github.com/helm/helm/security/advisories/GHSA-7jrj-346p-74mh\r\nhttps://github.com/helm/helm/security/advisories/GHSA-pc4m-vgvp-h97q\r\nhttps://github.com/helm/helm/security/advisories/GHSA-57p9-mwjh-ccg7\r\nhttps://github.com/helm/helm/security/advisories/GHSA-qjw6-785x-f32h\r\n\r\n(a
+            blog post will be written with an overview and these release notes updated
+            with the link once published)\r\n\r\n## Installation and Upgrading\r\n\r\nDownload
+            Helm v3.22.2. The common platform binaries are here:\r\n\r\n- [MacOS amd64](https://get.helm.sh/helm-v3.22.2-darwin-amd64.tar.gz)
+            ([checksum](https://get.helm.sh/helm-v3.22.2-darwin-amd64.tar.gz.sha256sum)
+            / 207f2af3587941c4556e78ed8ef00ec6cefd0c4bb9e467aed7e468c2038b7896)\r\n-
+            [MacOS arm64](https://get.helm.sh/helm-v3.22.2-darwin-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-darwin-arm64.tar.gz.sha256sum)
+            / b27f240a5dd58a5a13173b90427fcd6a231f99dc8f3a5ae0246bac3766d0f189)\r\n-
+            [Linux amd64](https://get.helm.sh/helm-v3.22.2-linux-amd64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-amd64.tar.gz.sha256sum)
+            / ceb5ab7ba9f8e973a79c23fe68b5932dbf4f943cb2de0679aaf54e68794a9ffd)\r\n-
+            [Linux arm](https://get.helm.sh/helm-v3.22.2-linux-arm.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-arm.tar.gz.sha256sum)
+            / 268c5dcf8dfe561a43d706bcdb8b93bd0ee8702682f2c8e6b371f222dd67dfdd)\r\n-
+            [Linux arm64](https://get.helm.sh/helm-v3.22.2-linux-arm64.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-arm64.tar.gz.sha256sum)
+            / 1206981b10ab2ec836a94c9b9041712baf465d58bf89841d57366d4e04c80e7d)\r\n-
+            [Linux i386](https://get.helm.sh/helm-v3.22.2-linux-386.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-386.tar.gz.sha256sum)
+            / 002dd6526e704e8b68ee072aca9346cda8409c1fe3983a562f0531ae47341edb)\r\n-
+            [Linux ppc64le](https://get.helm.sh/helm-v3.22.2-linux-ppc64le.tar.gz)
+            ([checksum](https://get.helm.sh/helm-v3.22.2-linux-ppc64le.tar.gz.sha256sum)
+            / 05ca6746929e80b7589ae91cdbf4973535b0e59f4f873c12ea963cdd78a801dd)\r\n-
+            [Linux s390x](https://get.helm.sh/helm-v3.22.2-linux-s390x.tar.gz) ([checksum](https://get.helm.sh/helm-v3.22.2-linux-s390x.tar.gz.sha256sum)
+            / 4e4ad2436aa02594613d2e51b840d66869d2cd4ec22cd4d9f044f53df2cb0c1c)\r\n-
+            [Linux riscv64](https://get.helm.sh/helm-v3.22.2-linux-riscv64.tar.gz)
+            ([checksum](https://get.helm.sh/helm-v3.22.2-linux-riscv64.tar.gz.sha256sum)
+            / 3c941a1becda174203557ecd9d347e0c089192d8f87b876430923176fb5d2379)\r\n-
+            [Windows amd64](https://get.helm.sh/helm-v3.22.2-windows-amd64.zip) ([checksum](https://get.helm.sh/helm-v3.22.2-windows-amd64.zip.sha256sum)
+            / 2e61fef33f1cf2ba7ec08e6d17b7863d5b1ce1a008bef8a5077237fedce1e33d)\r\n-
+            [Windows arm64](https://get.helm.sh/helm-v3.22.2-windows-arm64.zip) ([checksum](https://get.helm.sh/helm-v3.22.2-windows-arm64.zip.sha256sum)
+            / e27ce6fbff78c6fc010e7fa670cf1a07f699fbb2ce2fb70377b153dc023e42da)\r\n\r\nThe
+            [Quickstart Guide](https://helm.sh/docs/intro/quickstart/) will get you
+            going from there. For **upgrade instructions** or detailed installation
+            notes, check the [install guide](https://helm.sh/docs/intro/install/).
+            You can also use a [script to install](https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3)
+            on any system with `bash`.\r\n\r\n## What's Next\r\n\r\n- 3.22.3 will
+            contain only bug fixes.\r\n- 3.23.2 is the next feature release. This
+            release will focus on ...\r\n\r\n## Changelog\r\n\r\n- [dev-v3] test(registry):
+            don't assume an empty credentials store in EmptyScopeMatchesNothing (#33020)
+            408a02119ceab973b89c93f17bd2b00400dc9ae5 (George Jenkins)\r\n- Merge commit
+            from fork 3b71ceed15ea004717eaa555769055481ee8c4ab (George Jenkins)\r\n-
+            Merge commit from fork 1e0e31de213d51003070bf1beb1b924bd2fcd1d6 (George
+            Jenkins)\r\n- Merge commit from fork a9678682974aaa4e403b829b1e74b744939213b8
+            (Andrew Block)\r\n- Merge commit from fork b27c788c97e746d9e6589d0b3463cd9491780354
+            (George Jenkins)\r\n- Merge commit from fork a11dcb48e680ba7e721a29092b1b97cc0be2a14c
+            (George Jenkins)\r\n- Merge commit from fork 0d8770aee947b79efe57615800b2214eebf7bcae
+            (George Jenkins)\r\n\r\n**Full Changelog**: https://github.com/helm/helm/compare/v3.22.1...v3.22.2"
+          created_at: "2026-12-06T22:26:14Z"
+          draft: false
+          html_url: https://github.com/helm/helm/releases/tag/v3.22.2
+          id: 471602209
+          immutable: true
+          name: Helm v3.22.2
+          node_id: RE_kwDOApspmc4cHBQh
+          prerelease: false
+          published_at: "2026-12-06T22:46:42Z"
+          tag_name: v3.22.2
+          tarball_url: https://api.github.com/repos/helm/helm/tarball/v3.22.2
+          target_commitish: main
+          updated_at: "2026-12-06T22:46:42Z"
+          upload_url: https://uploads.github.com/repos/helm/helm/releases/471602209/assets{?name,label}
+          url: https://api.github.com/repos/helm/helm/releases/471602209
+          zipball_url: https://api.github.com/repos/helm/helm/zipball/v3.22.2
     helmfile:
       1.1.5:
         githubRelease:

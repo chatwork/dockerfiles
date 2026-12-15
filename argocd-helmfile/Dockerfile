@@ -1,6 +1,6 @@
-FROM quay.io/argoproj/argocd:v3.6.6
+FROM quay.io/argoproj/argocd:v3.6.7
 
-LABEL version="3.6.6-1.9.0"
+LABEL version="3.6.7-1.9.0"
 LABEL maintainer="sakamoto@chatwork.com"
 
 # NOTE: This image is pushed as linux/amd64 and linux/arm64 in a single build,
